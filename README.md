@@ -4,7 +4,7 @@
 
 I bring seven years of cloud engineering experience to building AI and data solutions around customer workflows. My foundation is GCP, Kubernetes, Terraform, CI/CD, SRE, and MLOps; my focus is turning an operational problem into a working integration with clear success criteria, security controls, and a practical handoff.
 
-**Open to Forward Deployed Engineer and Applied AI Engineer roles.**
+**Seeking a Forward Deployed Engineer role.**
 
 ### How I approach an engagement
 
