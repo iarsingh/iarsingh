@@ -40,6 +40,14 @@ Public labs, not production tenants. Retrieval is local; cluster apply stays off
 | Platform / FDE | [Internal developer platform](https://github.com/iarsingh/internal-developer-platform) · [AI customer deployment](https://github.com/iarsingh/ai-customer-deployment-platform) |
 | Capstone | [Enterprise agentic ops](https://github.com/iarsingh/enterprise-agentic-ops-platform) |
 
+### Recent hands-on work
+
+| Project | What you can explore |
+| --- | --- |
+| [IncidentOps](https://github.com/iarsingh/pyMlSystem) | A local incident triage demo with FastAPI, React, a synthetic-data routing classifier, runbook retrieval, engineer feedback, and optional MLflow tracking. Cloud deployment templates are included but not deployed. |
+| [Python and ML engineering labs](https://github.com/iarsingh/python-ml-framework-labs) | NumPy feature engineering, data quality gates, scikit-learn training and drift reporting, and a validated FastAPI prediction service using synthetic data. |
+| [MLOps practice datasets](https://github.com/iarsingh/kaggle-mlops-datasets) | Reproducible synthetic datasets for model monitoring, incident correlation, cloud cost analysis, and RAG evaluation, with data dictionaries and generator scripts. |
+
 ### Cloud and platform foundation
 
 | Project | What it demonstrates |
